@@ -1,0 +1,20 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/media/
+backend/error.txt
+backend/db_test_output.txt
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+[Bb]in/
+[Oo]bj/
